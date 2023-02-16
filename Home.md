@@ -1,4 +1,4 @@
-Welcome to the at-ire wiki!
+Welcome to the @ire wiki!
 
 Som kund vill jag ha möjlighet att kunna söka på produkter för att välja en specifik produkt jag vill ha.
 
