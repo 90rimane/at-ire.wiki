@@ -1,1 +1,1 @@
-0169 2023 @ire Gruppen
+&copy; 2023 @ire Gruppen
