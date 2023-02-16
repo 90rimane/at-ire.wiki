@@ -12,4 +12,6 @@ Som kund vill jag ha en sida om “Kontakta oss” för att kunna se företagsin
 
 Som kund vill jag ha en tydlig navigation där jag kan välja vilken kategori jag vill besöka för att spara tid och lättare kunna navigera inne på webbsidan.
 
+Jag som kund vill se vilka fraktalternativ det finns att välja på så att jag kan välja det bästa fraktalternativet för mig.
+
 
