@@ -2,7 +2,9 @@ Welcome to the @ire wiki!
 
 Som kund vill jag ha möjlighet att kunna söka på produkter för att välja en specifik produkt jag vill ha.
 
-Som kund vill jag kunna spara/lägga/ta bort produkter på en favoritsida så att jag kan kontrollera mina köp. - (Local Storage)
+Som kund vill jag kunna spara/lägga till produkter på en favoritsida så att det blir lättare att se mina favoritplagg utan att behöva leta upp dessa igen. - (Local Storage)
+
+Som kund vill jag kunna skapa och hantera ett personligt konto, så att jag enkelt kan spåra min beställningshistorik, spara min betalnings- och fraktinformation och få specialerbjudanden och kampanjer.
 
 Jag som kund vill kunna välja mellan olika betalningsalternativ för att kunna välja det bästa alternativet för mig.
 
@@ -14,11 +16,9 @@ Som kund vill jag ha en tydlig navigation där jag kan välja vilken kategori ja
 
 Jag som kund vill se vilka fraktalternativ det finns att välja på så att jag kan välja det bästa fraktalternativet för mig.
 
-Jag som kund vill få upp totalkostanden för mitt köp innan betalning så att det inte blir några överraskningar.
+Som kund vill jag kunna lämna feedback och recensioner för produkter jag har köpt, så att andra kunder kan dra nytta av min erfarenhet.
 
-
-
-
+Som kund vill jag kunna kontrollera statusen för min beställning, inklusive spårningsinformation, så att jag kan förutse leverans och göra arrangemang för att ta emot mina varor.
 
 
 
