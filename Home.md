@@ -1,5 +1,6 @@
 # Welcome to the @ire wiki!
 
+* Som kund vill jag ha en tydlig och clean design på webbsidan så att det blir lättare att navigera sig inne på sidan.
 * Som kund vill jag ha möjlighet att kunna söka på produkter för att välja en specifik produkt jag vill ha.
 * Som kund vill jag kunna spara/lägga till produkter på en favoritsida så att det blir lättare att se mina favoritplagg utan att behöva leta upp dessa igen. - (Local Storage)
 * Som kund vill jag kunna skapa och hantera ett personligt konto, så att jag enkelt kan spåra min beställningshistorik, spara min betalnings- och frakt information och få specialerbjudanden och kampanjer.
