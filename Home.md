@@ -1,6 +1,7 @@
 # Welcome to the @ire wiki!
 
-# Sprint 1 Skapa grundläggande design och funktioner.
+# Sprint 1 
+## Skapa grundläggande design och funktioner.
 
 * Som kund vill jag ha en tydlig och clean design på webbsidan så att det blir lättare att navigera sig inne på sidan.
 * Som kund vill jag ha möjlighet att kunna söka på produkter för att välja en specifik produkt jag vill ha.
