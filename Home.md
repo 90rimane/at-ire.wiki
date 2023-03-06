@@ -1,5 +1,12 @@
 # Welcome to the @ire wiki!
 
+## Definition of Done
+* Koden för funktionaliteten uppfyller den kodstandard som vi kommit överens om.
+* Funktionaliteten är responsiv.
+* Funktionaliteten producerar inga fel eller varningar i konsolen.
+* Har en visuell design som uppfyller vissa bestämda regler.
+* Funktionaliteten uppfyller relevanta tillgänglighetskrav.
+
 # Sprint 1 
 ## Skapa grundläggande design och funktioner.
 
