@@ -11,6 +11,7 @@
 * Som kund vill jag ha en tydlig navigation där jag kan välja vilken kategori jag vill besöka för att spara tid och lättare kunna navigera inne på webbsidan.
 
 # Sprint 2
+## Ha en fungerande E-handelswebbsida där man kan lägga till produkter i varukorgen och köpa produkter.
 
 * Jag som kund vill se vilka fraktalternativ det finns att välja på så att jag kan välja det bästa frakt alternativet för mig.
 * Som kund vill jag kunna lämna feedback och recensioner för produkter jag har köpt, så att andra kunder kan dra nytta av min erfarenhet.
